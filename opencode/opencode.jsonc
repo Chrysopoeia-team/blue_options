@@ -1,0 +1,124 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "火山AI网关/dashscope/deepseek-v4.1-flash",
+  "providers": {
+    "火山AI网关": {
+      "name": "火山AI网关",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://st8tp3ajl0df3n8b8l8qu.apigateway-cn-beijing.volceapi.com/v1",
+        "apiKey": "{env:HUOSHAN_API_KEY}"
+      },
+      "models": {
+        "deepseek-v4-flash": {
+          "name": "DeepSeek-V4-Flash"
+        },
+        "deepseek-v4-pro": {
+          "name": "DeepSeek-V4-Pro"
+        },
+        "qwen3.7-plus": {
+          "name": "Qwen3.7-Plus",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          }
+        },
+        "qwen3.7-max": {
+          "name": "Qwen3.7-Max"
+        },
+        "doubao-seed-2.1-pro": {
+          "name": "DouBao-Seed-2.1-Pro"
+        },
+        "MiniMax-M3": {
+          "name": "MiniMax-M3"
+        },
+        "glm-5.3": {
+          "name": "GLM-5.3",
+          "variants": [
+            { "id": "high", "body": { "reasoning_effort": "high" } },
+            { "id": "xhigh", "body": { "reasoning_effort": "xhigh" } }
+          ]
+        },
+        "glm-5.3-flash": {
+          "name": "GLM-5.3-Flash"
+        },
+        "glm-5.2": {
+          "name": "GLM-5.2"
+        },
+        "hy3": {
+          "name": "HunYuan3"
+        },
+        "kimi-k2.7-code": {
+          "name": "Kimi-K2.7-Code"
+        },
+        "qwen3.8-flash": {
+          "name": "Qwen3.8-Flash"
+        },
+        "qwen4-max": {
+          "name": "Qwen4-Max"
+        },
+        "qwen3.8-max": {
+          "name": "Qwen3.8-Max"
+        },
+        "kimi-k3": {
+          "name": "Kimi-K3"
+        },
+        "hy4": {
+          "name": "HunYuan4"
+        },
+        "hy4-flash": {
+          "name": "HunYuan4-Flash"
+        },
+        "MiniMax-M3.1-Flash": {
+          "name": "MiniMax-M3.1-Flash"
+        },
+        "zhipu/glm-5.4": {
+          "name": "GLM-5.4",
+          "variants": [
+            { "id": "high", "body": { "reasoning_effort": "high" } },
+            { "id": "xhigh", "body": { "reasoning_effort": "xhigh" } }
+          ]
+        },
+        "baidu/deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash (Baidu)"
+        },
+        "baidu/glm-5.3": {
+          "name": "GLM-5.3 (Baidu)"
+        },
+        "baidu/kimi-k3.1-pro": {
+          "name": "Kimi K3.1 Pro (Baidu)"
+        },
+        "dashscope/deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash (DashScope)"
+        },
+        "dashscope/glm-5.3": {
+          "name": "GLM-5.3 (DashScope)"
+        },
+        "dashscope/kimi-k3.1-pro": {
+          "name": "Kimi K3.1 Pro (DashScope)"
+        },
+        "moonshot/kimi-k3.1-pro": {
+          "name": "Kimi K3.1 Pro (Moonshot)"
+        },
+        "tencent/deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash (Tencent)"
+        },
+        "tencent/glm-5.3": {
+          "name": "GLM-5.3 (Tencent)"
+        },
+        "tencent/kimi-k3": {
+          "name": "Kimi K3 (Tencent)"
+        },
+        "volcengine/deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash (Volcengine)"
+        },
+        "volcengine/glm-5.3": {
+          "name": "GLM-5.3 (Volcengine)"
+        },
+        "zhipu/glm-5.3": {
+          "name": "GLM-5.3 (Zhipu)"
+        }
+      }
+    }
+  }
+}

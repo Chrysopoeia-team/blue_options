@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://st8tp3ajl0df3n8b8l8qu.apigateway-cn-beijing.volceapi.com/compatible",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "volcengine/deepseek-v4.1-flash",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "zhipu/glm-5.4",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "qwen3.8-flash",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "API_TIMEOUT_MS": "3000000"
+  },
+  "model": "sonnet"
+}
