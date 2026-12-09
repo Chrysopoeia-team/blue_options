@@ -11,9 +11,12 @@
 ├── opencode/
 │   ├── README.md
 │   └── opencode.jsonc      # 部署到 ~/.config/opencode/opencode.jsonc
-└── claude/
+├── claude/
+│   ├── README.md
+│   └── settings.json       # 部署到 ~/.claude/settings.json
+└── clang-format/
     ├── README.md
-    └── settings.json       # 部署到 ~/.claude/settings.json
+    └── .clang-format       # 拷贝到各项目根目录（随项目走）
 ```
 
 ## 部署速查
@@ -22,11 +25,15 @@
 | --- | --- | --- | --- |
 | OpenCode | `opencode/opencode.jsonc` | `~/.config/opencode/opencode.jsonc` | [opencode/README.md](opencode/README.md) |
 | Claude Code | `claude/settings.json` | `~/.claude/settings.json` | [claude/README.md](claude/README.md) |
+| clang-format | `clang-format/.clang-format` | 各项目根目录 `.clang-format` | [clang-format/README.md](clang-format/README.md) |
 
 ```sh
 mkdir -p ~/.config/opencode ~/.claude
 cp opencode/opencode.jsonc ~/.config/opencode/opencode.jsonc
 cp claude/settings.json    ~/.claude/settings.json
+
+# clang-format 随项目走，拷到项目目录而不是家目录
+cp clang-format/.clang-format <项目根目录>/.clang-format
 ```
 
 ## 密钥
